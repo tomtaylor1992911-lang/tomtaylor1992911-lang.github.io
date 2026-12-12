@@ -1,8 +1,8 @@
 {
   "orcid": "0000-0003-0360-5526",
   "source_url": "https://orcid.org/0000-0003-0360-5526",
-  "last_sync": "2026-12-11T18:23:59Z",
-  "work_count": 56,
+  "last_sync": "2026-12-12T17:01:51Z",
+  "work_count": 57,
   "publications": [
     {
       "id": "orcid-e03cb9e4c83c2c4e",
@@ -197,6 +197,19 @@
       "url": "https://doi.org/10.3390/min16111189",
       "type": "journal-article",
       "put_code": 233368542,
+      "source": "orcid"
+    },
+    {
+      "id": "orcid-9b7d121045cf02eb",
+      "title": "Planner–Executor–Reviewer: A Role-Specialized Multi-Agent Framework for Collaborative Fault Localization and Automated Program Repair",
+      "authors": "Wenhao Lu, Chenlei Dai, Tao Chen, Qiang Tang",
+      "journal": "Technologies",
+      "year": 2026,
+      "publication_date": "2026-12-09",
+      "doi": "10.3390/technologies14120850",
+      "url": "https://doi.org/10.3390/technologies14120850",
+      "type": "journal-article",
+      "put_code": 236442716,
       "source": "orcid"
     },
     {
@@ -734,13 +747,13 @@
     }
   ],
   "sync_info": {
-    "public_groups": 56,
+    "public_groups": 57,
     "excluded_patents": 0,
     "duplicates_removed": 0,
     "types": {
-      "journal-article": 56
+      "journal-article": 57
     },
-    "details_received": 56,
+    "details_received": 57,
     "missing_authors": 11,
     "missing_journal": 0,
     "warnings": []
