@@ -1,8 +1,8 @@
 {
   "orcid": "0000-0003-0360-5526",
   "source_url": "https://orcid.org/0000-0003-0360-5526",
-  "last_sync": "2026-12-20T08:26:11Z",
-  "work_count": 57,
+  "last_sync": "2026-12-21T09:12:28Z",
+  "work_count": 58,
   "publications": [
     {
       "id": "orcid-e03cb9e4c83c2c4e",
@@ -158,6 +158,19 @@
       "url": "https://doi.org/10.1021/acs.langmuir.6c04686",
       "type": "journal-article",
       "put_code": 225973981,
+      "source": "orcid"
+    },
+    {
+      "id": "orcid-06531ca499b3b1a5",
+      "title": "Numerical Parametric Study of Liquid–Solid Coupled Multicavity Sound Absorbers for Underwater Vehicles Under Hydrostatic Preload",
+      "authors": "Minglang Dai, Qiang Tang",
+      "journal": "Journal of Marine Science and Engineering",
+      "year": 2026,
+      "publication_date": "2026-12-19",
+      "doi": "10.3390/jmse14242480",
+      "url": "https://doi.org/10.3390/jmse14242480",
+      "type": "journal-article",
+      "put_code": 237422155,
       "source": "orcid"
     },
     {
@@ -747,13 +760,13 @@
     }
   ],
   "sync_info": {
-    "public_groups": 57,
+    "public_groups": 58,
     "excluded_patents": 0,
     "duplicates_removed": 0,
     "types": {
-      "journal-article": 57
+      "journal-article": 58
     },
-    "details_received": 57,
+    "details_received": 58,
     "missing_authors": 11,
     "missing_journal": 0,
     "warnings": []
