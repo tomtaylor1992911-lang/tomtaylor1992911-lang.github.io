@@ -1,7 +1,7 @@
 {
   "orcid": "0000-0003-0360-5526",
   "source_url": "https://orcid.org/0000-0003-0360-5526",
-  "last_sync": "2026-12-23T08:54:46Z",
+  "last_sync": "2026-12-24T09:00:00Z",
   "work_count": 59,
   "publications": [
     {
@@ -179,11 +179,11 @@
       "authors": "Minglang Dai, Qiang Tang",
       "journal": "Journal of Marine Science and Engineering",
       "year": 2026,
-      "publication_date": "2026-12-19",
+      "publication_date": "2026-12",
       "doi": "10.3390/jmse14242480",
       "url": "https://doi.org/10.3390/jmse14242480",
       "type": "journal-article",
-      "put_code": 237422155,
+      "put_code": 237790067,
       "source": "orcid"
     },
     {
