@@ -1,7 +1,7 @@
 {
   "orcid": "0000-0003-0360-5526",
   "source_url": "https://orcid.org/0000-0003-0360-5526",
-  "last_sync": "2026-12-26T08:48:24Z",
+  "last_sync": "2026-12-27T09:00:13Z",
   "work_count": 59,
   "publications": [
     {
@@ -88,11 +88,11 @@
       "authors": "Ailei Lang, Zhiyan Li, Xiaxia Cui, Qiang Tang",
       "journal": "Mathematics",
       "year": 2026,
-      "publication_date": "2026-12-22",
+      "publication_date": "2026-12",
       "doi": "10.3390/math0004667167",
       "url": "https://doi.org/10.3390/math0004667167",
       "type": "journal-article",
-      "put_code": 237644245,
+      "put_code": 238028877,
       "source": "orcid"
     },
     {
