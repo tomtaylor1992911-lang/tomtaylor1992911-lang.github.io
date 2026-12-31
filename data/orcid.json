@@ -1,8 +1,8 @@
 {
   "orcid": "0000-0003-0360-5526",
   "source_url": "https://orcid.org/0000-0003-0360-5526",
-  "last_sync": "2026-12-30T09:35:20Z",
-  "work_count": 59,
+  "last_sync": "2026-12-31T09:36:56Z",
+  "work_count": 60,
   "publications": [
     {
       "id": "orcid-e03cb9e4c83c2c4e",
@@ -262,6 +262,19 @@
       "url": "https://doi.org/10.3390/app162110719",
       "type": "journal-article",
       "put_code": 232026749,
+      "source": "orcid"
+    },
+    {
+      "id": "orcid-33ef16fa117a7c38",
+      "title": "Regional Reconstruction and Camera Layout Optimization for Visible Tomography of Large-Area Negative Ion Beams Under Restricted Viewing Conditions",
+      "authors": "Anpeng Liu, Yan Wang, Yupeng Chen, Jingjing Zhang, Peijian Yin, Qiang Tang, Jianglong Wei, Lizhen Liang",
+      "journal": "Photonics",
+      "year": 2026,
+      "publication_date": "2026-12-30",
+      "doi": "10.3390/photonics0004762265",
+      "url": "https://doi.org/10.3390/photonics0004762265",
+      "type": "journal-article",
+      "put_code": 238461781,
       "source": "orcid"
     },
     {
@@ -773,13 +786,13 @@
     }
   ],
   "sync_info": {
-    "public_groups": 59,
+    "public_groups": 60,
     "excluded_patents": 0,
     "duplicates_removed": 0,
     "types": {
-      "journal-article": 59
+      "journal-article": 60
     },
-    "details_received": 59,
+    "details_received": 60,
     "missing_authors": 11,
     "missing_journal": 0,
     "warnings": []
